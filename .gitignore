@@ -159,3 +159,6 @@ venv/
 # Variant patch sets
 !/patches/
 !/patches/**
+
+# Local non-kernel artifacts kept outside the tree
+artifacts/
